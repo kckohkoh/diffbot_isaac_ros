@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"git checkout -b main && git branch --set-upstream-to=origin/main main && git pull origin main\",\"timeout\":60000,\"description\":\"Set up main branch and pull from remote\"}",
+  "error": "Exit code 128\nSwitched to a new branch 'main'\nfatal: branch 'main' does not exist\n\nSwitched to a new branch 'main'\nfatal: branch 'main' does not exist",
+  "timestamp": "2026-02-23T09:37:21.829Z",
+  "retry_count": 1
+}
